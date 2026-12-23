@@ -5,7 +5,7 @@
 
 - الإصدار الحالي: 1.0.0
 - زر التحميل يوجّه إلى ملف APK الدائم:
-  https://uesnyectlvwdxkdlrfdy.supabase.co/storage/v1/object/public/releases/rafiq-1.0.0.apk
+  https://uesnyectlvwdxkdlrfdy.supabase.co/storage/v1/object/public/releases/rafiq-1.0.3.apk
 
 ## بنية المشروع
 
