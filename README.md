@@ -3,9 +3,9 @@
 صفحة ثابتة احترافية لتحميل تطبيق «رفيق» (أندرويد)، بهوية التطبيق: بترولي وبرتقالي وعاجي فاتح.
 التطبيق مجاني بالكامل، صدقة جارية، بلا إعلانات وبلا اشتراكات.
 
-- الإصدار الحالي: 1.0.0
+- الإصدار الحالي: 1.0.1
 - زر التحميل يوجّه إلى ملف APK الدائم:
-  https://uesnyectlvwdxkdlrfdy.supabase.co/storage/v1/object/public/releases/rafiq-1.0.0.apk
+  https://uesnyectlvwdxkdlrfdy.supabase.co/storage/v1/object/public/releases/rafiq-1.0.1.apk
 
 ## بنية المشروع
 
